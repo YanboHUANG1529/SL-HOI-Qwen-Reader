@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slhoi-qwen-reader"
+version = "0.1.0"
+description = "Image-level Qwen presence readout for frozen SL-HOI detections"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<2", "torch>=2.5.1"]
+
+[project.optional-dependencies]
+qwen = ["transformers==5.6.2", "torchvision>=0.20.1", "pillow>=10"]
+
+[tool.setuptools]
+packages = ["slhoi_reader"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
